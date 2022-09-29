@@ -1,5 +1,5 @@
 1. [Feature List](https://github.com/Stefan-Allen/CO550/wiki/Feature-list)
-2. [Project Plan])
+2. [Project Plan]()
 3. [Background]()
 4. [Use Case Diagram]()
 5. [UC1 Specification]()
