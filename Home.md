@@ -7,7 +7,7 @@ Assessment CW2a ASP.NET Core 6.0 LogBooks
 
 ---Stefan--- 
 1. [Logbook 1](https://github.com/Stefan-Allen/CO550/wiki/Stefan-LogBook-1)   
-2. [Logbook 2](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)  
+2. [Logbook 2](https://github.com/Stefan-Allen/CO550/wiki/Stefan-LogBook-2)  
 3. [Logbook 3](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)  
 4. [Logbook 4](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)  
 5. [Logbook 5](https://github.com/BNU-550/WebApps21/wiki/CW1-Marking)  
