@@ -1,1 +1,1 @@
-BNU CO550 Web Applications | 2021 Semester 1
+BNU CO550 Web Applications | 2022 Semester 1
