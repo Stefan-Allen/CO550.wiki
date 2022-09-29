@@ -27,4 +27,4 @@ Assessment CW2a ASP.NET Core 6.0 LogBooks
 5. [Logbook 5](https://github.com/Stefan-Allen/CO550/wiki/Ben-LogBook-5)  
 
 ---Docs---
-5. [Docs](https://github.com/Stefan-Allen/CO550/wiki/Docs)
+1. [Docs](https://github.com/Stefan-Allen/CO550/wiki/Docs)
