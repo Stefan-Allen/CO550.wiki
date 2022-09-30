@@ -8,7 +8,7 @@
 5. What is a pull request
 6. What is an Issue
 
-1- This is a version control system used to help a group work together on projects.
+1- This is a version control system used to help a group work together on projects. <br />
 2- Commits are like save points which you can add messages and go back to if you encounter a problem after.
    Push is used to upload your local repository to a remote repository.
    Pull is used to download a remote repository to update your local repository.
