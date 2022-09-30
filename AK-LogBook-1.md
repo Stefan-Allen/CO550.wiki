@@ -25,7 +25,12 @@ By doing this it speeds up download time and saves storage space. This improves 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
+Bootstrap is an open-source CSS framework which is used for web applications and websites.
+It is good for web interface layouts as it has a base code gives which means you don't have to start from scratch.
+This prevents repetition in code as well as giving responsive designs that can adapt to screen sizes which allows it to be used on multiple devices.
+By doing this it allows the website to stay consistent and keep the layout looking clean and clear.
+
+The bootstrap grid system is based on 12 columns.
 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
