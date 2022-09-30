@@ -20,7 +20,7 @@
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
 Minification is used to remove all unnecessary characters like spaces from the source code in markup language to reduce the size of it.
-By doing this it speeds up download time and saves storage space.
+By doing this it speeds up download time and saves storage space. This improves the efficiency as it takes less long to load and requires less bandwidth.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
