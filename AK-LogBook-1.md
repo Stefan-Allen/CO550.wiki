@@ -57,8 +57,8 @@ This means that the value can be 0.
 
 1- MVC design pattern is a software used to create user interfaces but separates them into three different parts.
 Model is used to manage the data, View is used in the user interface and are markup syntaxes and controllers are used to monitor requests made to make 
-sure everything is running smoothly.
-2- Razor syntax is code that can be used to create dynamic content when the web page is being loaded.
+sure everything is running smoothly. <b />
+2- Razor syntax is code that can be used to create dynamic content when the web page is being loaded. <b />
 3- MVVM is a software design pattern that is made to separate program logic and user interface controls. It stands for Model-view-Viewmodel.
-This has all the software that solutions that overcome all the drawbacks to MVC.
+This has all the software that solutions that overcome all the drawbacks to MVC. <b />
 4- In software engineering, dependency injection is a design pattern where an object or function receives other objects or functions that it depends on
