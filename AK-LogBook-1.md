@@ -8,11 +8,19 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+1. This is a version control system used to help a group work together on projects.
+2. Commits are like save points which you can add messages and go back to if you encounter a problem after.
+   Push is used to upload your local repository to a remote repository.
+   Pull is used to download a remote repository to update your local repository.
+3. Clone is used to make a copy of a repository and is useful for when you want to have it on more than one device.
+4. Every time a commit is made a new branch is created. Branches are a way of seeing all of the changes and features added as you went along.
+5. A pull request lets others know that you made changes so they can update their repositories with what you have added.
+6. Issues are used to keep track of things like bugs.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+Minification is used to remove all unnecessary characters like spaces from the source code in markup language to reduce the size of it.
+By doing this it speeds up download time and saves storage space.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
