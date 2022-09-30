@@ -55,4 +55,6 @@ This means that the value can be 0.
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
-[INSERT ANSWERS HERE]
+1- MVC design pattern is a software used to create user interfaces but separates them into three different parts.
+Model is used to manage the data, View is used in the user interface and are markup syntaxes and controllers are used to monitor requests made to make 
+sure everything is running smoothly.
