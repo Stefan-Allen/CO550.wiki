@@ -45,7 +45,8 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+The quetion mark means that it is nullable. These are instances of the system.
+This means that the value can be 0.
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
