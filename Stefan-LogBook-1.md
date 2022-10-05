@@ -59,7 +59,6 @@ Making a login and registration page from scratch would be long and tedious when
 
 - 2. Allow the creation of templates for generating HTML webpages this allows the HTML to be dynamic rather than static with c# embedded within the code 
 - 3. NVVM stands for Model-view-Viewmodel, The MVVM pattern is applied to applications where the presentation and model share the same layer and is used for patterns of presentation based on the MVC for modern User Interface.
-- 4.
+- 4. is a design pattern object, whereby one object supplies the dependencies of another object that can be used.
 
 
-[INSERT ANSWERS HERE]
