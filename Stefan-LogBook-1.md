@@ -55,4 +55,8 @@ Making a login and registration page from scratch would be long and tedious when
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
+1. MVC is a software used to display and control activity, the controller is connecting between the model and view while also managing requests, Model is used to manage the data and the view is the user interface.
+
+display and controlling activities, and Controller is the connecting component between the Model and View components of the MVC. It is the famously known option for systems with multiple views for data volumes to transform it with high speed.
+
 [INSERT ANSWERS HERE]
