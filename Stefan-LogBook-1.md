@@ -6,7 +6,6 @@ A version control system that is used in team projects to track content
 
 2. What is commit, push and pull
 Commit - Is a copy of your repository taken at any point in time which you can add messages or go back to any point 
-
 Push - used to upload remote local files to a remote repository 
 Pull - Used to Pull files of a remote repository onto your local machine 
 
