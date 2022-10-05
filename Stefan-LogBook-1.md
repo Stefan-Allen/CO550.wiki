@@ -46,7 +46,7 @@ Making a login and registration page from scratch would be long and tedious when
 }
 ```
 
-? Means null and can have no value 
+? Means nullable These are instances of the system and can have no value 
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
