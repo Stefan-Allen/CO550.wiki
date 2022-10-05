@@ -30,7 +30,6 @@ Why it is useful for building web interface layouts. How many columns is the boo
 
 Bootstrap uses HTML, CSS And JS to allow web developers to build fully responsive and quick websites saving them a lot of time as they don't have to code a lot of CSS for this, bootstrap uses a maximum of 12 columns in a grid system, it uses a mixture of containers, rows, and columns to make it fully responsive.
 
-[INSERT ANSWER HERE]
 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
