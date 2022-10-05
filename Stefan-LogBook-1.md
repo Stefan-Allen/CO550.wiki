@@ -21,14 +21,14 @@
 6. What is an Issue
 - Keep track of bugs in an organized way or ask questions 
 
-[INSERT ANSWER HERE]
-
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+Removing any unnecessary code/characters increases the speed and accessibility of the code while decreasing the bandwidth used 
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
+
+Bootstrap uses HTML, CSS And JS to allow web developers to build fully responsive and quick websites saving them a lot of time as they don't have to code a lot of CSS for this, bootstrap uses a maximum of 12 columns in a grid system, it uses a mixture of containers, rows, and columns to make it fully responsive.
 
 [INSERT ANSWER HERE]
 
