@@ -34,7 +34,9 @@ Bootstrap uses HTML, CSS And JS to allow web developers to build fully responsiv
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+Making a login and registration page from scratch would be long and tedious when Registration and Login can be easily integrated with PHP and MySQL.
+
+
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -44,7 +46,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+? Means null and can have no value 
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
