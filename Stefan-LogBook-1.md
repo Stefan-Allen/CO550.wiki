@@ -3,16 +3,22 @@
 ## Question 1 (12 marks) – Explain Git
 1. What is it?
 A version control system that is used in team projects to track content 
+
 2. What is commit, push and pull
 Commit - Is a copy of your repository taken at any point in time which you can add messages or go back to any point 
+
 Push - used to upload remote local files to a remote repository 
 Pull - Used to Pull files of a remote repository onto your local machine 
+
 3. What is clone
 Is used to create a copy of a remote repository on your local machine which you can edit.
+
 4. What is branching
 Show you the last commits that you made on the branch and allow you to look back at all the commits made on the branches.
+
 5. What is a pull request
 Allow people to accept or reject and view the changes made before they go out and if accepted the changes will be made.
+
 6. What is an Issue
 Keep track of bugs in a organized way or asking questions 
 
