@@ -1,4 +1,4 @@
-1. [Feature List](https://github.com/Stefan-Allen/CO550/wiki/Feature-list)
+1. [Feature List](https://github.com/Stefan-Allen/CO550/files/9719609/Feature.List.docx)
 2. [Project Plan]()
 3. [Background]()
 4. [Use Case Diagram]()
