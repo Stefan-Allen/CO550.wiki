@@ -46,7 +46,7 @@ It wouldn't be advantageous as it would be a very buggy being a newly built syst
 }
 ```
 
-The quetion mark means that it is nullable. These are instances of the system.
+The question mark means that it is nullable. These are instances of the system.
 This means that the value can be 0.
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
