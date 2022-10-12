@@ -3,7 +3,7 @@
 3. [Background]()
 4. [User Use Case Diagram](https://user-images.githubusercontent.com/91545196/195461274-8d62f697-f0f7-4061-959f-90c6b925d376.png)  
 [Staff Use Case Diagram](https://user-images.githubusercontent.com/91545196/195461353-2563462e-b829-4d31-b9f5-36843a948b8c.png)  
-[Manager Use Case Diagram](https://user-images.githubusercontent.com/91545196/195461390-1e1f781b-739e-4c95-b2b6-d6c1f8e5913b.png) 
+[Manager Use Case Diagram](https://user-images.githubusercontent.com/91545196/195461390-1e1f781b-739e-4c95-b2b6-d6c1f8e5913b.png)   
 [Use Case Diagram Drawing](https://user-images.githubusercontent.com/91545196/195461759-4dc77c2a-5704-4a82-9f2b-bf9f91e64c40.jpeg)
 5. [UC1 Specification]()
 6. [UC2 Specification]()
