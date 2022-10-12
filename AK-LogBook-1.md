@@ -36,7 +36,7 @@ The bootstrap grid system is based on 12 columns.
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+It wouldn't be advantageous as it would be a very buggy being a newly built system. This would also take a lot longer to build as you would be building from scratch as well testing after as well. Using your own system would also come with security risks as well as an existing system would already have security updates to stop this problem.
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
