@@ -25,7 +25,8 @@ By doing this it speeds up download time and saves storage space. This improves 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-Bootstrap is an open-source CSS framework which is used for web applications and websites.
+Bootstrap is an open-source CSS framework which is used for websites.
+Tt useful as it has built in templates for navigation, forms, buttons and other interface components.
 It is good for web interface layouts as it has a base code gives which means you don't have to start from scratch.
 This prevents repetition in code as well as giving responsive designs that can adapt to screen sizes which allows it to be used on multiple devices.
 By doing this it allows the website to stay consistent and keep the layout looking clean and clear.
