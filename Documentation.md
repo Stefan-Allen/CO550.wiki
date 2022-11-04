@@ -6,7 +6,7 @@
 [Manager Use Case Diagram](https://user-images.githubusercontent.com/91545196/195461390-1e1f781b-739e-4c95-b2b6-d6c1f8e5913b.png)   
 [Use Case Diagram Drawing](https://user-images.githubusercontent.com/91545196/195461759-4dc77c2a-5704-4a82-9f2b-bf9f91e64c40.jpeg)
 5. [Use Case Specifications](https://github.com/Stefan-Allen/CO550/files/9925045/Use.Case.Descriptions.docx)
-6. [Class Diagram]()
-7. [ERD]()
+6. [Class Diagram](https://github.com/Stefan-Allen/CO550/blob/main/Diagrams/Class%20Diagram.PNG)
+7. [ERD](https://github.com/Stefan-Allen/CO550/blob/main/Diagrams/ERD%20Diagram.PNG)
 8. [Extra Design Inspiration](https://user-images.githubusercontent.com/91545196/199870590-00b16b7d-1755-43af-805b-0abe48300cd5.png)
 
