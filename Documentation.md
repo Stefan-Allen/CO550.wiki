@@ -8,4 +8,5 @@
 5. [Use Case Specifications](https://github.com/Stefan-Allen/CO550/files/9925045/Use.Case.Descriptions.docx)
 6. [Class Diagram]()
 7. [ERD]()
+8. [Extra Design Inspiration](https://user-images.githubusercontent.com/91545196/199870590-00b16b7d-1755-43af-805b-0abe48300cd5.png)
 
