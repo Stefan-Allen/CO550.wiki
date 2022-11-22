@@ -25,12 +25,12 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-Client-side code runs on the client's device while server-side code runs on the server.
+Client-side code runs on the client's device while server-side code runs on the server. |
 Client-side code 
-Advantage: Quicker execution and doesn't need to access the server
-Disadvantage: Not supported by all browser types 
+Advantage: Quicker execution and doesn't need to access the server |
+Disadvantage: Not supported by all browser types |
 server-side code
-Advantage: Can have improved security compared to client-side code  
+Advantage: Can have improved security compared to client-side code | 
 Disadvantage: Increase the load on the server 
 
 ## Question 4 (2 marks)
