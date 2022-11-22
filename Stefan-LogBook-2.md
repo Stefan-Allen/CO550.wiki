@@ -8,10 +8,10 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
 
 [LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook2(1)/RazorCurrencyConverter)
+![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook2SS/Screenshot%202022-11-22%20125405(1).png)
+![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook2SS/Screenshot%202022-11-22%20125453(2).png)
+![Screenshot3](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook2SS/Screenshot%202022-11-22%20125522(3).png)
 
-https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook2SS/Screenshot%202022-11-22%20125405(1).png
-https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook2SS/Screenshot%202022-11-22%20125453(2).png
-https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook2SS/Screenshot%202022-11-22%20125522(3).png
 
 ## Task 2 (4 marks)
 
