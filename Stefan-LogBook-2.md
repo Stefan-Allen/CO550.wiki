@@ -20,7 +20,9 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 [LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook2(2)/RazorCurrencyConverter)
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook2SS/Screenshot%202022-11-25%20154921%202%202%201.png)
+![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook2SS/Screenshot%202022-11-25%20154945%202%202%202.png)
+
 
 ## Question 3 (2 marks)
 
