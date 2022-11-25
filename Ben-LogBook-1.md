@@ -53,4 +53,15 @@ The question mark means that the parameter is nullable, this means the provided 
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
-[INSERT ANSWERS HERE]
+MVC design pattern and the different roles of Models, Views, and Controllers.
+MVC is a design pattern that consists of three different parts which are the Models, Views and Controllers.
+The Model handles the data logic for everything, the View handles displaying the information in the model to the user and the Controller handles data flow into the Model instance/object and updates the view whenever data has changed that needs to be updated.
+
+Razor syntax, Using C# mixed with html in your Views/Pages?
+Razor syntax is a programming syntax used for embedding server based code in a web page it alsos for us to use C# in our webpage easily by intergrating code into the same file as our html code.
+
+The MVVM design pattern used by Razor Pages
+The MVVM pattern is used when the presentation and model share the same layer, this is popilar in WPF and the main feature of MVVM is that the view is updated automatically when a chnage happens in the model which is very help for information and data handling as it requries less work from the developer.
+
+Explain Dependancy Injection
+Dependancy Injection is a process of injecting the required classes into the class that depends on them, this is done with models in razor
