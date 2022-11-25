@@ -8,6 +8,9 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
 
 ![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/Images/Logbook2_1.PNG)
+![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/Images/Logbook2_2.PNG)
+![Screenshot 3](https://github.com/Akes08/CO550-Web-App/blob/main/Images/Logbook2_3.PNG)
+![Screenshot 4](https://github.com/Akes08/CO550-Web-App/blob/main/Images/Logbook2_4.PNG)
 
 ## Task 2 (4 marks)
 
