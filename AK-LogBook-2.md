@@ -7,10 +7,7 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
-
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
-
+![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/Images/Logbook2_1.PNG)
 
 ## Task 2 (4 marks)
 
