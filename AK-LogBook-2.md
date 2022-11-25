@@ -21,11 +21,16 @@ is entered.
 
 ## Task 2 (4 marks)
 
-Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
+A simple currency convertor script using Razor Pages.  This converts from pounds(GBP) to dollars(USD). If no value is entered then nothing is returned
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+**Screenshot 1**
+![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/RazorCurrencyConverter/Images/screenshot1.PNG)
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+**Screenshot 2**
+![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/RazorCurrencyConverter/Images/screenshot2.PNG)
+
+**Screenshot 3**
+![Screenshot 3](https://github.com/Akes08/CO550-Web-App/blob/main/RazorCurrencyConverter/Images/screenshot3.PNG)
 
 ## Question 3 (2 markS)
 
