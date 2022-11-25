@@ -80,8 +80,11 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook2(2)/RazorCurrencyConverter)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook3(4)/ContosoUniversity/ContosoUniversity)
+
+![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20165115%203%204%201.png)
+![Screenshot3](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20165144%203%204%202.png)
+![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20165155%203%204%203.png)
 
 ## Question 5 (1 mark)
 
