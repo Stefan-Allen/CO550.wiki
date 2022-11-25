@@ -60,8 +60,6 @@ Screenshot your code and working UI where appropriate
 
 [LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook3(3)/Logbook%203%20(3))
 
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
-
 ![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164554%203%203%203.png)
 ![Screenshot3](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164514%203%203%201.png)
 ![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164532%203%203%202.png)
