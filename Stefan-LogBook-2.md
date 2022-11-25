@@ -17,7 +17,7 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+[LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook2(2)/RazorCurrencyConverter)
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
