@@ -1,25 +1,27 @@
 # CO550 LogBook 1 (20%)
 
 ## Question 1 (12 marks) – Explain Git
+commit, push and pull
 1. What is it?
-- A version control system that is used in team projects to track content 
+2. What is commit, push and pull
+3. What is clone
+4. What is branching
+5. What is a pull request
+6. What is an Issue
 
-## Question 2 What is commit, push and pull
-1. Commit - Is a copy of your repository taken at any point in time which you can add messages or go back to any point 
-2. Push - used to upload remote local files to a remote repository 
-3. Pull - Used to Pull files of a remote repository onto your local machine 
+1. A version control system that is used in team projects to track content 
 
-## Question 3 What is clone
-Is used to create a copy of a remote repository on your local machine which you can edit.
+2(a). Commit - Is a copy of your repository taken at any point in time which you can add messages or go back to any point 
+2(b). Push - used to upload remote local files to a remote repository 
+2(c). Pull - Used to Pull files of a remote repository onto your local machine 
 
-## Question 4 What is branching
-Show you the last commits that you made on the branch and allow you to look back at all the commits made on the branches.
+3. Is used to create a copy of a remote repository on your local machine which you can edit.
 
-## Question 5 What is a pull request
-Allow people to accept or reject and view the changes made before they go out and if accepted the changes will be made.
+4. Show you the last commits that you made on the branch and allow you to look back at all the commits made on the branches.
 
-## Question 6 What is an Issue
-Keep track of bugs in an organized way or ask questions 
+5. Allow people to accept or reject and view the changes made before they go out and if accepted the changes will be made.
+
+6. Keep track of bugs in an organized way or ask questions 
 
 ## Question 7 (2 marks) – Explain what code “minification” is and why it is useful. 
 
