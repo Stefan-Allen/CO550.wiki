@@ -36,8 +36,11 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook2(2)/RazorCurrencyConverter)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook3(2)/WebApplication1)
+
+![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164034%203%202%201.png)
+![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164054%203%202%202.png)
+![Screenshot3](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164107%203%202%203.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
