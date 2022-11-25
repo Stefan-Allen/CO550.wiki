@@ -90,6 +90,8 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
+Allows for easy control of data 
+
 [INSERT ANSWER HERE]
 
 ## Question 6 (6 marks)
