@@ -21,21 +21,19 @@ commit, push and pull
 
 6 - Keep track of bugs in an organized way or ask questions 
 
-## Question 7 (2 marks) – Explain what code “minification” is and why it is useful. 
+## Question 2 (2 marks) – Explain what code “minification” is and why it is useful.
 
 Removing any unnecessary code/characters increases the speed and accessibility of the code while decreasing the bandwidth used 
 
-## Question 8 (4 marks) – Explain what Bootstrap is 
+## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
 Bootstrap uses HTML, CSS And JS to allow web developers to build fully responsive and quick websites saving them a lot of time as they don't have to code a lot of CSS for this, bootstrap uses a maximum of 12 columns in a grid system, it uses a mixture of containers, rows, and columns to make it fully responsive.
 
-## Question 9 (2 mark) – User Registration and Login
+## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
 Making a login and registration page from scratch would be long and tedious when Registration and Login can be easily integrated with PHP and MySQL.
-
-
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -54,10 +52,10 @@ Making a login and registration page from scratch would be long and tedious when
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
-- 1. MVC is a software used to display and control activity, the controller is connecting between the model and view while also managing requests, Model is used to manage the data and the view is the user interface.
+1. MVC is a software used to display and control activity, the controller is connecting between the model and view while also managing requests, Model is used to manage the data and the view is the user interface.
 
-- 2. Allow the creation of templates for generating HTML webpages this allows the HTML to be dynamic rather than static with c# embedded within the code 
-- 3. NVVM stands for Model-view-Viewmodel, The MVVM pattern is applied to applications where the presentation and model share the same layer and is used for patterns of presentation based on the MVC for modern User Interface.
-- 4. is a design pattern object, whereby one object supplies the dependencies of another object that can be used.
+2. Allow the creation of templates for generating HTML webpages this allows the HTML to be dynamic rather than static with c# embedded within the code 
+3. NVVM stands for Model-view-Viewmodel, The MVVM pattern is applied to applications where the presentation and model share the same layer and is used for patterns of presentation based on the MVC for modern User Interface.
+4. is a design pattern object, whereby one object supplies the dependencies of another object that can be used.
 
 
