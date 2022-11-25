@@ -9,17 +9,17 @@ commit, push and pull
 5. What is a pull request
 6. What is an Issue
 
-1. A version control system that is used in team projects to track content 
+1 - A version control system that is used in team projects to track content 
 
-2. Commit - Is a copy of your repository taken at any point in time to which you can add messages or go back to any point, Push - used to upload remote local files to a remote repository, Pull - Used to Pull files of a remote repository onto your local machine 
+2 - Commit - Is a copy of your repository taken at any point in time to which you can add messages or go back to any point, Push - used to upload remote local files to a remote repository, Pull - Used to Pull files of a remote repository onto your local machine 
 
-3. Is used to create a copy of a remote repository on your local machine which you can edit.
+3 - Is used to create a copy of a remote repository on your local machine which you can edit.
 
-4. Show you the last commits that you made on the branch and allow you to look back at all the commits made on the branches.
+4 - Show you the last commits that you made on the branch and allow you to look back at all the commits made on the branches.
 
-5. Allow people to accept or reject and view the changes made before they go out and if accepted the changes will be made.
+5 - Allow people to accept or reject and view the changes made before they go out and if accepted the changes will be made.
 
-6. Keep track of bugs in an organized way or ask questions 
+6 - Keep track of bugs in an organized way or ask questions 
 
 ## Question 7 (2 marks) – Explain what code “minification” is and why it is useful. 
 
