@@ -90,23 +90,23 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-Allows for easy control of data 
-
-[INSERT ANSWER HERE]
+Entity Framework can be developed with not that much knowledge of a database as it does most of the operations and commands for you, 
+Allows for easy control of data while direct database querying is much slower at importing data into memory.
 
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
-- Database First
-- Model First
-- Code First
+
+- Database First - minimises the amount of redundant data while allowing you to control inconsistencies in the data, making sharing data easier while maintaining the security and database infrastructure. Database first approach uses entity framework which creates the class needed that's used as the link between the database and controller.
+
+- Model First - Starts by creating the models and then based on the object models design the database models, this is mainly used in projects where the database isn't created yet it allows you to see the relations amongst all the models and entities while the database isn't made.
+
+- Code First - Coding first focuses on what the client is after and building a system around that this can be one of the best models to use as its faster than the other approaches and focuses on the main goal while not having to worry about any of the databases while coding the project.
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
-
-[INSERT ANSWER HERE]
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+Database First
