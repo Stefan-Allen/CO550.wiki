@@ -41,6 +41,8 @@ Screenshot your code and working UI where appropriate
 ![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164034%203%202%201.png)
 ![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164054%203%202%202.png)
 ![Screenshot3](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164107%203%202%203.png)
+![Screenshot4](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/1.png)
+
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
@@ -63,6 +65,7 @@ Screenshot your code and working UI where appropriate
 ![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164554%203%203%203.png)
 ![Screenshot3](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164514%203%203%201.png)
 ![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/Screenshot%202022-11-25%20164532%203%203%202.png)
+![Screenshot4](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook3SS/2.png)
 
 ## Task 4 MVC Contoso (10 marks)
 
