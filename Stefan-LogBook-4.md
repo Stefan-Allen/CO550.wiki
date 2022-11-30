@@ -41,7 +41,12 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook4(3)/LogBook4(3)) 
+
+![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%203%20(1).png)
+![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%203%20(2).png)
+![Screenshot3](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%203%20(3).png)
+![Screenshot4](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%203%20(4).png)
 
 ## Task 5 (20 marks) – Tutorial Work
 
