@@ -23,6 +23,8 @@ their enrolled course details on the one page/view
 
 [Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-6.0)
 
+![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%202%20(1).png)
+![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%202%20(2).png)
 
 ## Question 3 (4 marks) Overposting
 
