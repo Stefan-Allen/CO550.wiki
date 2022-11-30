@@ -3,7 +3,11 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+ASP.NET Scaffolding is a code generation framework for web applications, it is used when you want to quickly interact with the data models and can highly speed up the development times.
+
+Scaffolding consists of pages, entity pages, field pages, and filter templates. these allow you to quickly develop data-driven websites, ASP.NET Scaffolding is a lot easier to use than a lot of alternatives, some of the benifis are;  Simplicity, Manageability, Customizability and Extensibility are just some of the benefits.
+
+ASP.NET Scaffolding has a lot of advantages but also has a lot of disadvantages; Costly, changes might not work in different versions, and moving to a different server can work out to be very expensive.
 
 ## Task 2 (8 marks) – Showing Related Data
 
