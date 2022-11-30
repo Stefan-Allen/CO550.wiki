@@ -12,6 +12,10 @@ ASP.NET Scaffolding has a lot of advantages but also has a lot of disadvantages;
 ## Task 2 (8 marks) – Showing Related Data
 
 [Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-6.0)     
+
+![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%201%20(1).png)
+![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%201%20(2).png)
+
 [Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-6.0)
 
 Modify the Student Details page so that it shows the student details together with
