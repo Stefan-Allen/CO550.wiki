@@ -80,4 +80,4 @@ Migrations:
 ![Screenshot6](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(6).png)
 
 
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+[LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook4(4)/LogBook4(4)) 
