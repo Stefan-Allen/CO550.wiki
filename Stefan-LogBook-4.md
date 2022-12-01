@@ -72,12 +72,14 @@ Migrations:
 -	Update existing entities and create all new entities specified in tutorial
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
+![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(7).png)
 ![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(1-1).png)
 ![Screenshot3](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(5).png)
 ![Screenshot4](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(3).png)
 ![Screenshot5](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(4).png)
 ![Screenshot5](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(2).png)
 ![Screenshot6](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(6).png)
+
 
 
 [LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook4(4)/LogBook4(4)) 
