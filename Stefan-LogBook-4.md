@@ -61,6 +61,9 @@ Migrations:
 -	Database successfully dropped
 -	Initial migration successfully created
 
+![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(1).png)
+
+
 [Complex Data Models Part 5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/complex-data-model?view=aspnetcore-6.0&tabs=visual-studio)      
 -	Demonstrate the addition of data annotations on the model
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
@@ -68,6 +71,13 @@ Migrations:
 -	Successfully create and apply a new database migration
 -	Update existing entities and create all new entities specified in tutorial
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
+
+![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(1-1).png)
+![Screenshot3](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(5).png)
+![Screenshot4](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(3).png)
+![Screenshot5](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(4).png)
+![Screenshot5](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(2).png)
+![Screenshot6](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(6).png)
 
 
 [INSERT SCREENSHOTS FOR EACH POINT ABOVE]
