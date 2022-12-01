@@ -78,7 +78,7 @@ Migrations:
 ![Screenshot4](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(3).png)
 ![Screenshot5](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(4).png)
 ![Screenshot5](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(2).png)
-![Screenshot6](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(6).png)
+![Screenshot6](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%204%20(68).png)
 
 
 
