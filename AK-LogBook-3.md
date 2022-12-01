@@ -78,7 +78,7 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+The main benefit of EF compared with direct database is developer productivity. The Entity Framework enables developers to work with data in the form of domain-specific objects and properties. This way they don't have to concern themselves with the underlying database tables and columns where this data is stored.
 
 ## Question 6 (6 marks)
 
