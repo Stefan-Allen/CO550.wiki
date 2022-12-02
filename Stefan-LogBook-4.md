@@ -28,7 +28,9 @@ their enrolled course details on the one page/view
 
 ## Question 3 (4 marks) Overposting
 
-Explain what over posting is and how to protect against it.
+Explain what overposting is and how to protect against it.
+
+over-posting is an attack used on websites it is used to set values on the server that the developer didn't expect, to protect against it and ignore the IsAdmin property and extra attributes, like "Bind" which ignores the admin field.
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
