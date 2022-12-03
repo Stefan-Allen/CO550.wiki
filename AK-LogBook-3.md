@@ -91,7 +91,7 @@ Research the following concepts and explain in your own words what they are and 
 
 Database First - This allows you to reverse engineer a model from an existing database. The model is stored in an EDMX file and can be viewed and edited in the Entity Framework Designer. The classes that you create are automatically generated from the EDMX file.
 
-Model First - 
+Model First - This allows you to create a new model using the Entity Framework Designer and then generate a database schema from the model. This means a data model is made before having a database. The model is stored in an EDMX file and can be viewed and edited in the Entity Framework Designer.
 
 Code First - This allows you to define your model using C#. Code first migrations is much more effective because your database schema is fully based on your code models, and also has a form of version controlling things like your source code which allows you to version your database.
 
@@ -99,4 +99,4 @@ Code First - This allows you to define your model using C#. Code first migration
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+In task 1 Model First is used a data model is made before a database is created.
