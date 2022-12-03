@@ -89,7 +89,11 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+Database First - This allows you to reverse engineer a model from an existing database. The model is stored in an EDMX file and can be viewed and edited in the Entity Framework Designer. The classes that you create are automatically generated from the EDMX file.
+
+Model First - 
+
+Code First - This allows you to define your model using C#. Code first migrations is much more effective because your database schema is fully based on your code models, and also has a form of version controlling things like your source code which allows you to version your database.
 
 ## Question 7 (2 mark): 
 
