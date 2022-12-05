@@ -15,7 +15,8 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[Link to Github Repository](https://github.com/Akes08/CO550-Web-App/tree/main/ASP-Razor-Movies)
+
 **Screenshot 1**
 ![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-Razor-Movies/images/Screenshot1.PNG)
 
