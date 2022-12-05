@@ -16,15 +16,13 @@ their enrolled course details on the one page/view
 
 [Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-6.0)  
 
-[LINK TO YOUR GITHUB CODE]
-(https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook4(1)/LogBook4(1)) 
+[LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook4(1)/LogBook4(1)) 
 
 ![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%201%20(1).png)
 ![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%201%20(2).png)
 
 [Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-6.0)
-[LINK TO YOUR GITHUB CODE]
-(https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook4(2)) 
+[LINK TO YOUR GITHUB CODE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook4(2)) 
 
 ![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%202%20(1).png)
 ![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/Logbook4SS/4%202%20(2).png)
