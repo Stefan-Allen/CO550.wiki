@@ -46,10 +46,22 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded a model
 4. Added your three favourite movies
 
-Screenshot your code and working UI where appropriate
+[Link to Github Repository](https://github.com/Akes08/CO550-Web-App/tree/main/MvcMovie)
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+**Screenshot 1**
+![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/MvcMovie/images/core-web.PNG)
+
+**Screenshot 2**
+![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/MvcMovie/images/model.PNG)
+
+**Screenshot 3**
+![Screenshot 3](https://github.com/Akes08/CO550-Web-App/blob/main/MvcMovie/images/database.PNG)
+
+**Screenshot 4**
+![Screenshot 4](https://github.com/Akes08/CO550-Web-App/blob/main/MvcMovie/images/scaffold.PNG)
+
+**Screenshot 5**
+![Screenshot 5](https://github.com/Akes08/CO550-Web-App/blob/main/MvcMovie/images/seeded-database.PNG)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
