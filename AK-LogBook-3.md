@@ -111,8 +111,17 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Link to Github Repository](https://github.com/Akes08/CO550-Web-App/tree/main/ASP-MVC-Contoso)
+
+**Screenshot 1**
+![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/core_web.PNG)
+
+**Screenshot 2**
+![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/scaffolding.PNG)
+
+**Screenshot 3**
+![Screenshot 3](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/database.PNG)
+
 
 ## Question 5 (1 mark)
 
