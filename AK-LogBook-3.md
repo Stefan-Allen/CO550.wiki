@@ -89,6 +89,7 @@ Screenshot your code and working UI where appropriate
 ![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/Model.PNG)
 
 **Screenshot 3**
+
 ![Screenshot 3](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/Scaffolding.PNG)
 
 **Screenshot 4**
