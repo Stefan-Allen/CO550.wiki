@@ -21,6 +21,7 @@ Screenshot your code and working UI where appropriate
 ![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-Razor-Movies/images/Screenshot1.PNG)
 
 **Screenshot 2**
+
 ![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-Razor-Movies/images/Screenshot2.PNG)
 
 **Screenshot 3**
