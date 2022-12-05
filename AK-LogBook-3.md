@@ -80,8 +80,19 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Link to Github](https://github.com/Akes08/CO550-Web-App/tree/main/ASP_RazorContoso)
+
+**Screenshot 1**
+![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/core_web.PNG)
+
+**Screenshot 2**
+![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/Model.PNG)
+
+**Screenshot 3**
+![Screenshot 3](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/Scaffolding.PNG)
+
+**Screenshot 4**
+![Screenshot 4](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/Contoso_homepage.PNG)
 
 ## Task 4 MVC Contoso (10 marks)
 
