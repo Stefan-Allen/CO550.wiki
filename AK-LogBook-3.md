@@ -16,8 +16,20 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+**Screenshot 1**
+![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-Razor-Movies/images/Screenshot1.PNG)
 
+**Screenshot 2**
+![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-Razor-Movies/images/Screenshot2.PNG)
+
+**Screenshot 3**
+![Screenshot 3](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-Razor-Movies/images/Screenshot3.PNG)
+
+**Screenshot 4**
+![Screenshot 4](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-Razor-Movies/images/Screenshot4.PNG)
+
+**Screenshot 5**
+![Screenshot 5](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-Razor-Movies/images/Screenshot5.PNG)
  
 ## Task 2 MVC Movies (8 Marks)
 
