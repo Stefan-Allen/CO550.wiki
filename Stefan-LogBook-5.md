@@ -21,7 +21,21 @@ You may use Products the same as those used in your team project.
 7. A Shopping Item Razor Component
 8. Increase/Decrease the quantities of a Shopping Cart Item
 
-[[INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook5/BlazorApp)] [INSERT YOUR SCREENSHOTS HERE]
+[[INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/Stefan-Allen/CO550/tree/main/Stefan-Logbook/LogBook5/BlazorApp)] 
+
+[INSERT YOUR SCREENSHOTS HERE]
+![Screenshot1](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%201.png)
+![Screenshot2](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%202.png)
+![Screenshot3](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%203.png)
+![Screenshot4](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%204.png)
+![Screenshot5](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%205.png)
+![Screenshot7](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%207.png)
+![Screenshot8](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%208.png)
+![Screenshot9](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%209.png)
+![Screenshot10](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%2010.png)
+![Screenshot11](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%2011.png)
+![Screenshot12](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%2012.png)
+![Screenshot13](https://github.com/Stefan-Allen/CO550/blob/main/Stefan-Logbook/LogBook5(SS)/5%2013.png)
 
 The products listed must be unique to yourself
 1. Product List Screen Shot
