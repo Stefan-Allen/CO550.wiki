@@ -14,7 +14,7 @@ It improves speed and flexibility as it has features such as just-in-time constr
      
 [MVC Contoso Git Link](https://github.com/Akes08/CO550-Web-App/tree/main/ASP-MVC-Contoso)
 ![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/details.PNG)
-![Screenshot 2(https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/detailspage.PNG)
+![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/detailspage.PNG)
 
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
