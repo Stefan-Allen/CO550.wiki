@@ -111,7 +111,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[Link to Github Repository](https://github.com/Akes08/CO550-Web-App/tree/main/ASP-MVC-Contoso)
+[Link to Github Repository](https://github.com/Akes08/CO550-Web-App/tree/main/Logbook%203)
 
 **Screenshot 1**
 ![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/core_web.PNG)
