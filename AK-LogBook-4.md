@@ -8,6 +8,9 @@ It improves speed and flexibility as it has features such as just-in-time constr
 
 ## Task 2 (8 marks) – Showing Related Data
 
+Modify the Student Details page so that it shows the student details together with
+their enrolled course details on the one page/view
+
 [Razor Pages Contoso Git Link](https://github.com/Akes08/CO550-Web-App/tree/main/ASP_RazorContoso)
 ![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/details.PNG)
 ![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/details2.PNG)
@@ -18,8 +21,6 @@ It improves speed and flexibility as it has features such as just-in-time constr
 
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
-
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
 
 ## Question 3 (4 marks) Overposting
 
