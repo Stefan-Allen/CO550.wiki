@@ -7,7 +7,7 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 
 ## Task 2 (8 marks) – Showing Related Data
 
-[Part 2, Razor Pages Contoso]()
+[Razor Pages Contoso Git Link](https://github.com/Akes08/CO550-Web-App/tree/main/ASP_RazorContoso)
 ![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/details.PNG)
 ![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/details2.PNG)     
 [Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-6.0)
