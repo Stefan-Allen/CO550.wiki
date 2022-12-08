@@ -10,8 +10,11 @@ It improves speed and flexibility as it has features such as just-in-time constr
 
 [Razor Pages Contoso Git Link](https://github.com/Akes08/CO550-Web-App/tree/main/ASP_RazorContoso)
 ![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/details.PNG)
-![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/details2.PNG)     
-[Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-6.0)
+![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP_RazorContoso/Images/details2.PNG)
+     
+[MVC Contoso Git Link](https://github.com/Akes08/CO550-Web-App/tree/main/ASP-MVC-Contoso)
+![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/details.PNG)
+![Screenshot 2(https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/detailspage.PNG)
 
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
