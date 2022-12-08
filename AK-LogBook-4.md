@@ -3,7 +3,8 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+Scaffolding is a framework for generating code in ASP.NET MVC and Web apps. It generates code in Entity Framework for CRUD operations to interact with a database. 
+It improves speed and flexibility as it has features such as just-in-time construction, early binding, native optimization, and caching services which all improve this. make up scaffolding. The scaffolding is made up of pages, entity pages, field pages, and filter templates.
 
 ## Task 2 (8 marks) – Showing Related Data
 
@@ -20,6 +21,8 @@ their enrolled course details on the one page/view
 ## Question 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
+
+Overposting, also known as mass assignment, is an attack used on websites that use model-binding. It is used to set values on the server that a developer did not expect to be set. It is an injector that allows harmful actors to use the model of a web application with unexpected data. This would give them illegal access to the site's functions. A way to stop this would be password protection to restrict the kind of data that a page might take. You can limit the kind of data that a method will receive. The property can be used as it prevents changes to certain object attributes.
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
