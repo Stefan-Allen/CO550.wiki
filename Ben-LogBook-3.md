@@ -110,7 +110,7 @@ Proof of 5 Students<br />
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+Using Entity Framework means that if the Database Type being used is switched such as MySQL to MongoDB then all the code does not need to be updated.
 
 ## Question 6 (6 marks)
 
@@ -121,10 +121,16 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+Database First<br />
+Database First means that the models and code is created from the database entries, this means that all the code is built of the actual data in the database and is useful for already collected data.
+
+Model First<br />
+Model first means that the db schemas and code is created based on the EF Models provided, this allows everything to be formatted correctly easily for the model template.
+
+Code First<br />
+Code first means that you start by making the class for the domain entities rather than the classes for database schemas/models this can be helpful if you did not start by using a database.
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
-
-[INSERT ANSWER HERE]
+In Task 1 We are using the model first because we scaffold the code off the models.
