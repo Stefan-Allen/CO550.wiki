@@ -3,7 +3,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+ASP.NET Scaffolding is using Models to generate other components of Web Applications such as MVC Controllers and Views, Razor Pages, and API Endpoints, this is useful as it means that developers don't have to set up as many back-end systems and as the code that is generated will work 99% it decreases the amount of code that needs to be error checked and debugged, which is very helpful.
 
 ## Task 2 (8 marks) – Showing Related Data
 
@@ -13,8 +13,15 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+[Code Link - Razor Pages](https://github.com/DeathsCookie/LogBookTasks/tree/master/ContosoUniversity%20-%20LogBook%204%20Part%203)
+[Code Link - MVC Pages](https://github.com/DeathsCookie/LogBookTasks/tree/master/MVCUniversity)
 
+Razor Proof<br />
+Proof of Grades<br />
+![SS1](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/GradedDetails.PNG)
+MVC Proof<br />
+Proof of Grade<br />
+![SS2](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/MVCGradeProof.PNG)
 ## Question 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
