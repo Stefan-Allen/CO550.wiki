@@ -63,5 +63,5 @@ Razor syntax is a programming syntax used for embedding server based code in a w
 The MVVM design pattern used by Razor Pages.
 The MVVM pattern is used when the presentation and model share the same layer, this is popilar in WPF and the main feature of MVVM is that the view is updated automatically when a chnage happens in the model which is very help for information and data handling as it requries less work from the developer.
 
-Explain Dependancy Injection.
+# Explain Dependancy Injection.
 Dependancy Injection is a process of injecting the required classes into the class that depends on them, this is done with models in razor
