@@ -143,5 +143,5 @@ Code first means that you start by making the class for the domain entities rath
 
 ## Question 7 (2 mark): 
 
-Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
+Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?<br />
 In Task 1 We are using the model first because we scaffold the code off the models.
