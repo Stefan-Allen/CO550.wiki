@@ -9,7 +9,7 @@ is entered.
 
 [Code Link](https://github.com/DeathsCookie/LogBookTasks/tree/master/NameAndEmailRazorPages)     
 
-(https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/NameAndEmailRazorPages/BlankImage.PNG)
+![SS1](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/NameAndEmailRazorPages/BlankImage.PNG)
 
 
 ## Task 2 (4 marks)
