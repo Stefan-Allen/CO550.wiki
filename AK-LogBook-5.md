@@ -15,6 +15,7 @@ You may use Products the same as those used in your team project.
 [Github Link](https://github.com/Akes08/CO550-Web-App/tree/main/ExampleBlazorApp)
 
 **A Product Model**
+
 ![1](https://github.com/Akes08/CO550-Web-App/blob/main/ExampleBlazorApp/images/productmodel.PNG)
 
 **A Product Service**
