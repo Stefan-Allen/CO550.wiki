@@ -35,14 +35,25 @@ Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 
 Provide suitable evidence in the form of screenshots that you have:
 1. Created an MVC App
-2. Added and model
+2. Added a model
 3. Scaffolded a model
 4. Added your three favourite movies
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Code Link](https://github.com/DeathsCookie/LogBookTasks/tree/master/MVCUniversity%20-%20LogBook3)
+
+Proof of MVC APP<br />
+![SS1](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCMovie/ProofOfApp.PNG)<br />
+
+Proof of Model<br />
+![SS2](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCMovie/MovieModel.PNG)>br />
+
+Proof of Scaffold<br />
+![SS3](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCMovie/ScaffoldedModel.PNG)<br />
+
+Proof of Three Favourite Movies<br />
+![SS4](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCMovie/3Films.PNG)<br />
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
