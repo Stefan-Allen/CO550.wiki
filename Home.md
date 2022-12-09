@@ -6,7 +6,8 @@
 Assessment CW2a ASP.NET Core 6.0 LogBooks
 
 ---Stefan--- 
-1. [Logbooks](https://github.com/Stefan-Allen/CO550/wiki/Stefan-LogBook-1)   
+1. [Logbooks](https://github.com/Stefan-Allen/CO550/wiki/Logbooks-stefan
+)   
 
 
 ---Stefan--- 
