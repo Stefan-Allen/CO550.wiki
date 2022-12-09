@@ -73,4 +73,21 @@ Migrations:
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
 
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+Proof of Database Dropped and Migrated<br />
+![SS1](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/InitialMigrationFirst.PNG)
+![SS2](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/InitialMigrationSecond.PNG)
+
+Proof of Additional Annotations
+![SS3](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/AnnotatedModel.PNG)
+
+Proof of No Times
+![SS4](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/NoTimeForStudents.PNG)
+
+Proof of Client Side Validation
+![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/ClientSideValidation.PNG)
+
+Proof of Database Migration, Drop & Recreated<br />
+Had to drop database twice
+![SS6](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/DatabaseDroppedSuccessfully.PNG)
+![SS7](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/DatabaseRecreated.PNG)
+
