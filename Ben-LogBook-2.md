@@ -10,7 +10,10 @@ is entered.
 [Code Link](https://github.com/DeathsCookie/LogBookTasks/tree/master/NameAndEmailRazorPages)     
 
 ![SS1](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/NameAndEmailRazorPages/BlankImage.PNG)
-
+![SS2](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/NameAndEmailRazorPages/NoName.PNG)
+![SS3](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/NameAndEmailRazorPages/NoEmail.PNG)
+![SS4](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/NameAndEmailRazorPages/InvalidEmail.PNG)
+![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/NameAndEmailRazorPages/Success.PNG)
 
 ## Task 2 (4 marks)
 
