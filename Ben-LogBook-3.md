@@ -62,16 +62,16 @@ Screenshot your code and working UI where appropriate
 
 [Code Link](https://github.com/DeathsCookie/LogBookTasks/tree/master/ContosoUniversity%20-%20LogBook%203)
 
-Proof of Successful Setup
-![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/BasePage.PNG)
-Proof of ASP.NET APP
-![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/ProofOfASPWebApplication.PNG)
-Proof of Model
-![SS6](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/BaseModel.PNG)
-Proof of Scaffolding
-![SS7](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/ScaffoldedModel.PNG)
-Proof of Initialised Database
-![SS8](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/ProofOf5People.PNG)
+Proof of Successful Setup<br />
+![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/BasePage.PNG)<br />
+Proof of ASP.NET APP<br />
+![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/ProofOfASPWebApplication.PNG)<br />
+Proof of Model<br />
+![SS6](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/BaseModel.PNG)<br />
+Proof of Scaffolding<br />
+![SS7](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/ScaffoldedModel.PNG)<br />
+Proof of Initialised Database<br />
+![SS8](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/ProofOf5People.PNG)<br />
 
 
 ## Task 4 MVC Contoso (10 marks)
