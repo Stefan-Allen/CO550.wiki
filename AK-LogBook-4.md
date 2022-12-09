@@ -40,7 +40,21 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+I was unable to get the code to run as I was having issues running the in browser as it could not connect to the browser. However, I still completed the steps and added the code.
+
+[MVC Contoso Git Link](https://github.com/Akes08/CO550-Web-App/tree/main/ASP-MVC-Contoso)
+
+**Sorting**
+![Screenshot 1](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/sort1.PNG)
+
+**Filitering**
+![Screenshot 2](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/filtering.PNG)
+
+**Paginated List**
+![Screenshot 3](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/paginated.PNG)
+
+**Search**
+![Screenshot 4](https://github.com/Akes08/CO550-Web-App/blob/main/ASP-MVC-Contoso/images/search.PNG)
 
 ## Task 5 (20 marks) – Tutorial Work
 
