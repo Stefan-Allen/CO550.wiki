@@ -92,16 +92,16 @@ Screenshot your code and working UI where appropriate
 
 [Code Link](https://github.com/DeathsCookie/LogBookTasks/tree/master/MVCUniversity%20-%20LogBook3)
 
-Proof of Web APP
-![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/WebAppMVCProof.PNG)
-![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/ProofofApp.PNG)
-Proof of Student Model
-![SS6](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/ProofofModel.PNG)
-Proof of Scaffolded Model
-![SS7](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/ScaffoldedMVC.PNG)
-Proof of Setup Database
-![SS8](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/SetupDatabase.PNG)
-Proof of 5 Students
+Proof of Web APP<br />
+![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/WebAppMVCProof.PNG)<br />
+![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/ProofofApp.PNG)<br />
+Proof of Student Model<br />
+![SS6](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/ProofofModel.PNG)<br />
+Proof of Scaffolded Model<br />
+![SS7](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/ScaffoldedMVC.PNG)<br />
+Proof of Setup Database<br />
+![SS8](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/SetupDatabase.PNG)<br />
+Proof of 5 Students<br />
 ![SS9](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/Students.PNG)
 
 
