@@ -19,9 +19,15 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+[Code Link](https://github.com/DeathsCookie/LogBookTasks/tree/master/CurrencyConvertor)
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+![SS1](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/CurrencyConvertor/Blank.PNG)
+![SS2](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/CurrencyConvertor/MissingAmount.PNG)
+![SS3](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/CurrencyConvertor/MissingCurrency.PNG)
+![SS4](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/CurrencyConvertor/IncorrectType.PNG)
+![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/CurrencyConvertor/Euro.PNG)
+![SS6](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/CurrencyConvertor/USD.PNG)
+![SS7](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/CurrencyConvertor/AUD.PNG)
 
 ## Question 3 (2 markS)
 
