@@ -90,8 +90,21 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Code Link](https://github.com/DeathsCookie/LogBookTasks/tree/master/MVCUniversity%20-%20LogBook3)
+
+Proof of Web APP
+![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/WebAppMVCProof.PNG)
+![SS5](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/ProofofApp.PNG)
+Proof of Student Model
+![SS6](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/ProofofModel.PNG)
+Proof of Scaffolded Model
+![SS7](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/ScaffoldedMVC.PNG)
+Proof of Setup Database
+![SS8](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/SetupDatabase.PNG)
+Proof of 5 Students
+![SS9](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/Students.PNG)
+
+
 
 ## Question 5 (1 mark)
 
