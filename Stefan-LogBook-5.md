@@ -4,7 +4,9 @@
  
 Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pages
 
-[INSERT ANSWER HERE]
+Blazor combines C# with HTML to build dynamic web pages. Blazor uses modern .net that works with all browsers while Razor doesn't work on every browser. Blazor is totally client-side, whereas Razor is so it's slower or less responsive.
+
+Blazor is totally client-side - the server is simply the hosting page and provides any API controllers the application may require. Blazor is also easier to write in, single page applications and built on conponant models. 
 
 ## Task 2 (16 marks) – Blazor Components
 
