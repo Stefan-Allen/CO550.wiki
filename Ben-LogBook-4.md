@@ -22,9 +22,12 @@ Proof of Grades<br />
 MVC Proof<br />
 Proof of Grade<br />
 ![SS2](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/MVCUniversity/MVCGradeProof.PNG)
+
 ## Question 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
+
+Overposting is when hackers try to submit more data then is meant to be to insert data into model properties that are not meant to Inputted or Editted. This can be stopped by using viewmodels to keep a space between the actual database models and the ones that the database uses, you can also use a properties that isn't used and if it is then its an invalid request and should not be executed, and another way is to do server-side checks and make sure that everything is valid and in the correct format but also from a valid request.
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
@@ -37,7 +40,16 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[Code Link](https://github.com/DeathsCookie/LogBookTasks/tree/master/ContosoUniversity)
+
+Proof of Sorting<br />
+![SS1](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/SortByEnrollment.PNG)<br />
+Proof of Searching<br />
+![SS2](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/Search%20feature.PNG)<br />
+Proof of Paging<br />
+![SS3](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/SearchListLB4.PNG)<br />
+Proof of Student Body Statistics
+![SS4](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/RazorPagesContoso/StudentBodyStats.PNG)<br />
 
 ## Task 5 (20 marks) – Tutorial Work
 
