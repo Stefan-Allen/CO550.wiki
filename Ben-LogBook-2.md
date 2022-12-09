@@ -9,7 +9,7 @@ is entered.
 
 [Code Link](https://github.com/DeathsCookie/LogBookTasks/tree/master/NameAndEmailRazorPages)     
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+[](https://github.com/DeathsCookie/LogBookTasks/blob/master/Images/NameAndEmailRazorPages/BlankImage.PNG)
 
 
 ## Task 2 (4 marks)
