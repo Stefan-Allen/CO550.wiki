@@ -12,17 +12,31 @@ Create a new Blazor Server project and add the following features.
 
 You may use Products the same as those used in your team project.
 
-1. A Product Model
-2. A Product Service
-3. A Product List Razor Component
-4. A Product View Razor Component
-5. A Shopping Cart Service
-6. A Shopping Cart List Razor Component
-7. A Shopping Item Razor Component
-8. Increase/Decrease the quantities of a Shopping Cart Item
+[Github Link](https://github.com/Akes08/CO550-Web-App/tree/main/ExampleBlazorApp)
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOTS HERE]
+**A Product Model**
+![1](https://github.com/Akes08/CO550-Web-App/blob/main/ExampleBlazorApp/images/productmodel.PNG)
 
-The products listed must be unique to yourself
-1. Product List Screen Shot
-2. Shopping Cart Screen Shot
+**A Product Service**
+![2](https://github.com/Akes08/CO550-Web-App/blob/main/ExampleBlazorApp/images/productservice.PNG)
+
+**A Product List Razor Component**
+![3](https://github.com/Akes08/CO550-Web-App/blob/main/ExampleBlazorApp/images/productlist.PNG)
+
+**A Product View Razor Component**
+![4](https://github.com/Akes08/CO550-Web-App/blob/main/ExampleBlazorApp/images/productview.PNG)
+
+**A Shopping Cart Service**
+![5](https://github.com/Akes08/CO550-Web-App/blob/main/ExampleBlazorApp/images/cartservice.PNG)
+
+**A Shopping Cart List Razor Component**
+![6](https://github.com/Akes08/CO550-Web-App/blob/main/ExampleBlazorApp/images/cartlist.PNG)
+
+**A Shopping Item Razor Component**
+![7](https://github.com/Akes08/CO550-Web-App/blob/main/ExampleBlazorApp/images/itemrazor.PNG)
+
+**Increase/Decrease the quantities of a Shopping Cart Item**
+![8](https://github.com/Akes08/CO550-Web-App/blob/main/ExampleBlazorApp/images/increasedecrease.PNG)
+
+**Shopping Cart**
+![9](https://github.com/Akes08/CO550-Web-App/blob/main/ExampleBlazorApp/images/browser.PNG)
